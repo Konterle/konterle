@@ -1,6 +1,6 @@
 # Gestatten, Passi 👋
 
-ein netter Mensch mit zu viel usage in AI Tools.
+Ein netter Mensch mit zu viel usage in AI Tools.
 Wenn ein Tool zu teuer wird, überall KI einbaut oder seine eigentliche Aufgabe aus den Augen verliert, bau ich mir halt meine eigene Version.
 
 ## Projekte
